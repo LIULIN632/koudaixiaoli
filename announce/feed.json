@@ -25,20 +25,7 @@
   "endpoints": {
     "feedback": "https://www.linyang62633.vip/v1/feedback"
   },
-  "announcements": [
-    {
-      "id": "withdraw-0.2.12",
-      "level": "CRITICAL",
-      "title": "v0.2.12 撤回：这一版存在影响使用的问题，建议先不要更新，等修复版。",
-      "body": "已经装了 v0.2.12 的同学请等修复版；还没更新的先别更。安装包与旧版本的下载入口见「我的 → 更新」。"
-    },
-    {
-      "id": "1793981358717",
-      "level": "INFO",
-      "title": "0.1.12版本，先不要更新",
-      "body": ""
-    }
-  ],
+  "announcements": [],
   "beta": {
     "versionCode": 114,
     "versionName": "0.2.13",
